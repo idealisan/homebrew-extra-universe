@@ -26,6 +26,6 @@ cask "linkandroid" do
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/T/.LinkAndroid.PxXBHu",
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/T/.LinkAndroid.gQuO6t",
     "~/Library/Application Support/linkandroid",
-    "~/Library/Preferences/LinkAndroid.plist"
+    "~/Library/Preferences/LinkAndroid.plist",
   ]
 end

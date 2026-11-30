@@ -18,7 +18,7 @@ cask "stash-nsfw" do
     "/usr/local/var/log/stash-nsfw.err",
     "/usr/local/var/log/stash-nsfw.log",
     "~/.stash",
-    "~/Library/Application Support/Stash"
+    "~/Library/Application Support/Stash",
   ]
 
   caveats <<~EOS

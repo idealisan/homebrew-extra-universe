@@ -39,6 +39,6 @@ cask "wpsoffice-en" do
     "~/Library/Containers/com.kingsoft.wpsoffice.mac.global",
     "~/Library/Containers/com.kingsoft.wpsoffice.mac.global.recentfiles",
     "~/Library/Group Containers/2G98R5QYU5.wpsoffice",
-    "~/Library/Saved Application State/com.kingsoft.wpsoffice.mac.global.savedState"
+    "~/Library/Saved Application State/com.kingsoft.wpsoffice.mac.global.savedState",
   ]
 end

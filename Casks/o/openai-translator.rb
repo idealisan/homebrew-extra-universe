@@ -22,6 +22,6 @@ cask "openai-translator" do
     "~/Library/Caches/xyz.yetone.apps.openai-translator",
     "~/Library/Logs/DiagnosticReports/OpenAI Translator-2024-03-02-230629.ips",
     "~/Library/Saved Application State/xyz.yetone.apps.openai-translator.savedState",
-    "~/Library/WebKit/xyz.yetone.apps.openai-translator"
+    "~/Library/WebKit/xyz.yetone.apps.openai-translator",
   ]
 end

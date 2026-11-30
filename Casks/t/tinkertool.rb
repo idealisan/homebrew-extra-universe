@@ -33,6 +33,6 @@ cask "tinkertool" do
 
   zap trash: [
     "~/Library/Application Scripts/com.bresink.system.tinkertool",
-    "~/Library/Containers/com.bresink.system.tinkertool"
+    "~/Library/Containers/com.bresink.system.tinkertool",
   ]
 end

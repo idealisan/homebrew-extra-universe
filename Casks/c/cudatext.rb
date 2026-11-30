@@ -21,6 +21,6 @@ cask "cudatext" do
 
   zap trash: [
     "~/Library/Application Support/CudaText",
-    "~/Library/Saved Application State/com.uvviewsoft.cudatext.savedState"
+    "~/Library/Saved Application State/com.uvviewsoft.cudatext.savedState",
   ]
 end

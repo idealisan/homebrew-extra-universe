@@ -21,6 +21,6 @@ cask "peazip" do
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/com.company.peazip",
     "~/.config/peazip",
     "~/Library/Preferences/com.company.peazip.plist",
-    "~/Library/Saved Application State/com.company.peazip.savedState"
+    "~/Library/Saved Application State/com.company.peazip.savedState",
   ]
 end

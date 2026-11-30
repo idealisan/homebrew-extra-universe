@@ -37,6 +37,6 @@ cask "freefilesync" do
   zap trash: [
     "~/Library/Application Support/FreeFileSync",
     "~/Library/Preferences/org.freefilesync.FreeFileSync.plist",
-    "~/Library/Preferences/org.freefilesync.RealTimeSync.plist"
+    "~/Library/Preferences/org.freefilesync.RealTimeSync.plist",
   ]
 end

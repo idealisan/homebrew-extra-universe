@@ -23,6 +23,6 @@ cask "5ire" do
     "~/Library/Application Support/5ire",
     "~/Library/Logs/5ire",
     "~/Library/Preferences/app.5ire.desktop.plist",
-    "~/Library/Saved Application State/app.5ire.desktop.savedState"
+    "~/Library/Saved Application State/app.5ire.desktop.savedState",
   ]
 end

@@ -28,6 +28,6 @@ cask "adobe-downloader" do
     "~/Library/HTTPStorages/com.x1a0he.macOS.Adobe-Downloader",
     "~/Library/HTTPStorages/com.x1a0he.macOS.Adobe-Downloader.binarycookies",
     "~/Library/Preferences/com.x1a0he.macOS.Adobe-Downloader.plist",
-    "~/Library/Saved Application State/com.x1a0he.macOS.Adobe-Downloader.savedState"
+    "~/Library/Saved Application State/com.x1a0he.macOS.Adobe-Downloader.savedState",
   ]
 end

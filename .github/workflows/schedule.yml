@@ -43,7 +43,10 @@ jobs:
 
   bump-casks:
     name: Bump casks
-    if: github.repository == 'idealisan/homebrew-extra-universe'
+    # PR creation needs a PAT with `repo` scope (GITHUB_TOKEN reports no scopes
+    # to brew), so keep this upstream-only. The auto-bump job in test-install
+    # covers version updates for this fork.
+    if: github.repository == 'brewforge/homebrew-extras'
     runs-on: ${{ matrix.os }}
 
     strategy:

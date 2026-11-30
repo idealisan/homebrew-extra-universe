@@ -19,7 +19,7 @@ cask "android-platform-tools" do
 
   zap trash: [
     "~/.android",
-    "~/Library/Android/sdk/platform-tools"
+    "~/Library/Android/sdk/platform-tools",
   ]
 
   caveats <<~EOS

@@ -24,6 +24,6 @@ cask "peekai" do
     "~/Library/Application Support/Peek",
     "~/Library/Logs/Peek",
     "~/Library/Preferences/de.prateek.peek.plist",
-    "~/Library/Saved Application State/de.prateek.peek.savedState"
+    "~/Library/Saved Application State/de.prateek.peek.savedState",
   ]
 end

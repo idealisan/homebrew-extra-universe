@@ -23,6 +23,6 @@ cask "imfile" do
     "~/Library/Application Support/imFile",
     "~/Library/Logs/imFile",
     "~/Library/Preferences/app.imfile.native.plist",
-    "~/Library/Saved Application State/app.imfile.native.savedState"
+    "~/Library/Saved Application State/app.imfile.native.savedState",
   ]
 end

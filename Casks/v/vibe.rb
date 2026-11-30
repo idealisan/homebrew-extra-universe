@@ -27,6 +27,6 @@ cask "vibe" do
     "~/Library/Caches/thewh1teagle.vibe.plist",
     "~/Library/Preferences/github.com.thewh1teagle.vibe.plist",
     "~/Library/WebKit/github.com.thewh1teagle.vibe",
-    "~/Library/WebKit/thewh1teagle.vibe.plist"
+    "~/Library/WebKit/thewh1teagle.vibe.plist",
   ]
 end

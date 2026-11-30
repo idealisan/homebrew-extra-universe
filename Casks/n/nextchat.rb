@@ -22,6 +22,6 @@ cask "nextchat" do
     "~/Library/Application Support/com.yida.chatgpt.next.web",
     "~/Library/Caches/com.yida.chatgpt.next.web",
     "~/Library/Saved Application State/com.yida.chatgpt.next.web.savedState",
-    "~/Library/WebKit/com.yida.chatgpt.next.web"
+    "~/Library/WebKit/com.yida.chatgpt.next.web",
   ]
 end

@@ -19,6 +19,6 @@ cask "gridplayer" do
 
   zap trash: [
     "~/Library/Application Support/vzhd1701",
-    "~/Library/Saved Application State/com.vzhd1701.gridplayer.savedState"
+    "~/Library/Saved Application State/com.vzhd1701.gridplayer.savedState",
   ]
 end

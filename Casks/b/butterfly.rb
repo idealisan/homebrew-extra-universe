@@ -18,6 +18,6 @@ cask "butterfly" do
 
   zap trash: [
     "~/Library/Application Scripts/dev.linwood.butterfly",
-    "~/Library/Containers/butterfly"
+    "~/Library/Containers/butterfly",
   ]
 end

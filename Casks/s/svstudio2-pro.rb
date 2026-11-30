@@ -24,6 +24,6 @@ cask "svstudio2-pro" do
     "~/Library/HTTPStorages/com.dreamtonics.svstudio2.pro",
     "~/Library/HTTPStorages/com.dreamtonics.svstudio2.pro.binarycookies",
     "~/Library/Preferences/com.dreamtonics.svstudio2.pro.plist",
-    "~/Library/WebKit/com.dreamtonics.svstudio2.pro"
+    "~/Library/WebKit/com.dreamtonics.svstudio2.pro",
   ]
 end

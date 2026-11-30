@@ -20,6 +20,6 @@ cask "rune-music" do
   zap trash: [
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/ci.not.rune",
     "~/Library/Application Scripts/ci.not.rune",
-    "~/Library/Containers/ci.not.rune"
+    "~/Library/Containers/ci.not.rune",
   ]
 end

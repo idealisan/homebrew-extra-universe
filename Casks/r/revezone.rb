@@ -25,6 +25,6 @@ cask "revezone" do
   zap trash: [
     "~/Library/Application Support/revezone",
     "~/Library/Preferences/revezone.plist",
-    "~/Library/Saved Application State/revezone.savedState"
+    "~/Library/Saved Application State/revezone.savedState",
   ]
 end

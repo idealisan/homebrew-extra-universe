@@ -27,6 +27,6 @@ cask "muzik" do
     "~/Library/Caches/com.muzik-offline.dev",
     "~/Library/HTTPStorages/com.muzik-offline.dev",
     "~/Library/Preferences/com.muzik-offline.dev.plist",
-    "~/Library/WebKit/com.muzik-offline.dev"
+    "~/Library/WebKit/com.muzik-offline.dev",
   ]
 end

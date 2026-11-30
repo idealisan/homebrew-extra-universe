@@ -32,6 +32,6 @@ cask "goldendict-ng" do
   zap trash: [
     "/private/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/org.xiaoyifang",
     "~/Library/Preferences/org.xiaoyifang.plist",
-    "~/Library/Saved Application State/org.xiaoyifang.savedState"
+    "~/Library/Saved Application State/org.xiaoyifang.savedState",
   ]
 end

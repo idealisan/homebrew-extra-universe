@@ -21,6 +21,6 @@ cask "dvc-app" do
 
   zap trash: [
     "~/Library/Application Support/dvc",
-    "~/Library/Application Support/iterative"
+    "~/Library/Application Support/iterative",
   ]
 end
