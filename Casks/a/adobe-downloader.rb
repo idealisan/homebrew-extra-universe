@@ -12,6 +12,7 @@ cask "adobe-downloader" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "Adobe Downloader.app"
 
   zap trash: [

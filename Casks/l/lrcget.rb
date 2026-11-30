@@ -17,6 +17,7 @@ cask "lrcget" do
 
   auto_updates true
 
+  depends_on :macos
   app "LRCGET.app"
 
   zap trash: [

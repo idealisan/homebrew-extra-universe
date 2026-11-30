@@ -12,6 +12,7 @@ cask "ryujinx-ryubing" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "ryujinx.app"
 
   zap trash: [

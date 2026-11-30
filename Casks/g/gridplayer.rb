@@ -14,6 +14,7 @@ cask "gridplayer" do
 
   auto_updates true
 
+  depends_on :macos
   app "gridplayer.app"
 
   zap trash: [

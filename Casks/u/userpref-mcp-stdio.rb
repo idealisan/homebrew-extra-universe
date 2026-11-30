@@ -5,8 +5,7 @@ cask "userpref-mcp-stdio" do
   sha256 arm:   "9763d0aae7e4809140fc5796b342e52de8f6c370abd9001fd18246904469f16a",
          intel: "cd0a4ed1a55cf7e524e80c335b306650a66a7030ee3494bb77c92047d403a83e"
 
-  url "https://github.com/idealisan/user-preferences-mcp/releases/download/v#{version}/userpref-mcp-stdio_darwin_#{arch}",
-      verified: "github.com/idealisan/user-preferences-mcp/"
+  url "https://github.com/idealisan/user-preferences-mcp/releases/download/v#{version}/userpref-mcp-stdio_darwin_#{arch}"
   name "UserPref MCP Server (stdio)"
   desc "MCP stdio server providing a shared user preference store for AI agents"
   homepage "https://github.com/idealisan/user-preferences-mcp"
@@ -16,9 +15,9 @@ cask "userpref-mcp-stdio" do
     strategy :github_latest
   end
 
+  depends_on :macos
   binary "userpref-mcp-stdio_#{arch}", target: "userpref-mcp-stdio"
 
-  depends_on :macos
 
   caveats <<~EOS
     This is the stdio variant: your MCP client launches it and speaks MCP over

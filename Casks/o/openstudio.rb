@@ -26,6 +26,7 @@ cask "openstudio" do
   installer script: {
     executable: "#{staged_path}/OpenStudio-#{version.csv.first}+#{version.csv.second}-Darwin-arm64.app/Contents/MacOS/OpenStudio-#{version.csv.first}+#{version.csv.second}-Darwin-#{arch}",
   }
+  depends_on :macos
   binary "/Applications/OpenStudio-#{version.csv.first}/bin/openstudio"
 
   uninstall delete: "/Applications/OpenStudio-#{version.csv.first}"

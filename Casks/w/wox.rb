@@ -25,6 +25,7 @@ cask "wox" do
 
   auto_updates true
 
+  depends_on :macos
   app "Wox.app"
 
   zap trash: []

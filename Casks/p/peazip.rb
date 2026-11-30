@@ -2,8 +2,7 @@ cask "peazip" do
   version "11.4.0"
   sha256 "b31ec81e13dbe21a6189637855e55b827b2c7de046ba97060b689ace3f6248f9"
 
-  url "https://github.com/peazip/PeaZip/releases/download/#{version}/peazip-#{version}.DARWIN.aarch64.dmg",
-      verified: "github.com/peazip/PeaZip/"
+  url "https://github.com/peazip/PeaZip/releases/download/#{version}/peazip-#{version}.DARWIN.aarch64.dmg"
   name "Peazip"
   desc "Free Zip/Unzip software and Rar file extractor"
   homepage "https://peazip.github.io/"
@@ -15,10 +14,11 @@ cask "peazip" do
 
   auto_updates true
 
+  depends_on :macos
   app "PeaZip.app"
 
   service_menu = "#{staged_path}/PeaZip.app/Contents/Resources/share/batch/macOS service menus"
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/open",
                    args: ["#{service_menu}/PeaZip, add to archive.workflow"]
     system_command "/usr/bin/open",

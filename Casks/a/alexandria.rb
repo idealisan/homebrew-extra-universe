@@ -12,6 +12,7 @@ cask "alexandria" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "Alexandria.app"
 
   zap trash: [

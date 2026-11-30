@@ -5,8 +5,7 @@ cask "peekai" do
   sha256 arm:   "fab955026a103ef81ead20a25326c916b83c13b853113641f948a1a3dbf5cba1",
          intel: "162920f68f5bdddebd63cbe523e0c4fd563e4ac66ca99f339f1525201f88831b"
 
-  url "https://github.com/prateekkeshari/peek-ai/releases/download/#{version}/Peek-#{version}#{arch}mac.zip",
-      verified: "github.com/prateekkeshari/peek-ai/"
+  url "https://github.com/prateekkeshari/peek-ai/releases/download/#{version}/Peek-#{version}#{arch}mac.zip"
   name "Peek"
   desc "Access to ChatGPT, Bard, Poe, Pi, Perplexity, Claude Labs on Menu Bar"
   homepage "https://prateekkeshari.gumroad.com/l/peek"
@@ -18,6 +17,7 @@ cask "peekai" do
 
   auto_updates true
 
+  depends_on :macos
   app "Peek.app"
 
   zap trash: [

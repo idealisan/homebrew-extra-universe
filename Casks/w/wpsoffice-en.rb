@@ -9,8 +9,7 @@ cask "wpsoffice-en" do
   sha256 arm:   "a613a851f967890226797eb755530ce120c4fd263b24e8b43c1d5d6c82fd2565",
          intel: "0de6b2f7cbb751a13db9ea9632c2038d52fd829be7fd3643b14f0e90ed40e8b0"
 
-  url "https://wdl1.pcfg.cache.wpscdn.com/wpsdl/macwpsoffice/download/installer/WPSOffice_#{arch}_#{channel}.dmg",
-      verified: "wdl1.pcfg.cache.wpscdn.com/"
+  url "https://wdl1.pcfg.cache.wpscdn.com/wpsdl/macwpsoffice/download/installer/WPSOffice_#{arch}_#{channel}.dmg"
   name "WPS Office"
   desc "AI-Powered Office Suite for Everyone"
   homepage "https://wps.com/"
@@ -27,7 +26,7 @@ cask "wpsoffice-en" do
   end
 
   auto_updates true
-  depends_on macos: ">= :el_capitan"
+  depends_on :macos
 
   app "wpsoffice.app"
 

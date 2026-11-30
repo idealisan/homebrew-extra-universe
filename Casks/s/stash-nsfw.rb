@@ -7,12 +7,12 @@ cask "stash-nsfw" do
   desc "Web-based media collection organizer, written in Go"
   homepage "https://github.com/stashapp/stash"
 
-  depends_on macos: ">= :sierra"
+  depends_on :macos
   depends_on formula: "ffmpeg"
 
   binary "stash-macos", target: "stash-nsfw"
 
-  postflight do
+  postflight_steps do
     system_command "chmod", args: ["+x", "#{staged_path}/stash-macos"]
     system_command "xattr", args: ["-cr", "#{staged_path}/stash-macos"]
   end

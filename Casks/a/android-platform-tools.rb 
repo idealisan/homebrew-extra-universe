@@ -7,7 +7,7 @@ cask "android-platform-tools" do
   desc "Android SDK platform tools, including ADB and Fastboot"
   homepage "https://developer.android.com/tools/releases/platform-tools"
 
-  depends_on macos: ">= :sierra"
+  depends_on :macos
 
   binary "platform-tools/adb"
   binary "platform-tools/fastboot"
@@ -17,7 +17,7 @@ cask "android-platform-tools" do
   binary "platform-tools/mke2fs"
   binary "platform-tools/systrace"
 
-  postflight do
+  postflight_steps do
     system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/adb"]
     system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/fastboot"]
     system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/dmtracedump"]

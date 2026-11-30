@@ -5,8 +5,7 @@ cask "cudatext" do
   sha256 arm:   "0522f76428c5ac5d48a0f4c3e4da44669f2de025bc7ea331a52aeba334ac6460",
          intel: "fdabb851ac6b4b2962d8586efb77ebb7382d75a441367b11cd4e9e346302f8b7"
 
-  url "https://downloads.sourceforge.net/cudatext/release/#{version}/cudatext-macos-cocoa-#{arch}-#{version}.dmg.zip?viasf=1",
-      verified: "sourceforge.net/cudatext/"
+  url "https://downloads.sourceforge.net/cudatext/release/#{version}/cudatext-macos-cocoa-#{arch}-#{version}.dmg.zip?viasf=1"
   name "CudaText"
   desc "Text editor"
   homepage "https://cudatext.github.io/index.html"
@@ -16,9 +15,10 @@ cask "cudatext" do
     regex(%r{release/([^/]+)/cudatext-macos-cocoa-#{arch}-(\d+(\.\d+)+).dmg}i)
   end
 
+  depends_on :macos
   app "CudaText.app"
 
-  preflight do
+  preflight_steps do
     system_command "xattr",
                    args: ["-cr", "#{staged_path}/CudaText.app"]
   end

@@ -2,8 +2,7 @@ cask "sun-ray" do
   version "0.20.22"
   sha256 "2afc4b1f2ccaed6df643b4129c18418537e82b13d8aa1635850b7c195ed666f2"
 
-  url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-#{version}-arm64.dmg",
-      verified: "github.com/idealisan/sun-ray/"
+  url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-#{version}-arm64.dmg"
   name "Sun Ray"
   desc "GUI client for Xray-core with an embedded proxy core"
   homepage "https://github.com/idealisan/sun-ray/"

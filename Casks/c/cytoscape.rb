@@ -6,8 +6,7 @@ cask "cytoscape" do
          intel: "195a6a9e3ac1e70673222b4075db23ba1b357fa2026b1a2e5f2168b8ddd4eacb"
 
   version2 = version.tr(".", "_")
-  url "https://github.com/cytoscape/cytoscape/releases/download/#{version}/Cytoscape_#{version2}_macos_#{arch}.dmg",
-      verified: "github.com/cytoscape/cytoscape/"
+  url "https://github.com/cytoscape/cytoscape/releases/download/#{version}/Cytoscape_#{version2}_macos_#{arch}.dmg"
   name "Cytoscape"
   desc "Open source platform for network analysis and visualization"
   homepage "https://cytoscape.org/"

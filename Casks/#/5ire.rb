@@ -1,12 +1,11 @@
 cask "5ire" do
-  arch arm: "-arm64", intel: ""
+  arch arm: "-arm64"
 
   version "0.15.4"
   sha256 arm:   "91632dd596d5ec3a08cff5708dcf682e31a6526495175203c0e468436539b497",
          intel: "86f752146232ac76f879a231b7012dd1ecc9c69ff89c87fd0614c653929e623a"
 
-  url "https://github.com/nanbingxyz/5ire/releases/download/v#{version}/5ire-#{version}#{arch}.dmg",
-      verified: "github.com/nanbingxyz/5ire/"
+  url "https://github.com/nanbingxyz/5ire/releases/download/v#{version}/5ire-#{version}#{arch}.dmg"
   name "5ire"
   desc "Sleek AI Assistant & MCP Client"
   homepage "https://5ire.app/"
@@ -16,6 +15,7 @@ cask "5ire" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "5ire.app"
 
   zap trash: [

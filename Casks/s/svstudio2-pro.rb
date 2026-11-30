@@ -7,6 +7,7 @@ cask "svstudio2-pro" do
   desc "AI-based singing voice synthesis software"
   homepage "https://dreamtonics.com/synthesizerv/"
 
+  depends_on :macos
   pkg "svstudio2-pro-setup-latest.pkg"
 
   uninstall pkgutil: [

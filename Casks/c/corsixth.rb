@@ -15,6 +15,7 @@ cask "corsixth" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "CorsixTH.app"
 
   zap trash: [

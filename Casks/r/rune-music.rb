@@ -2,8 +2,7 @@ cask "rune-music" do
   version "1.1.0"
   sha256 "42ecbbd7cda5514afbf5147a561948ec86776af33614e5dad464404dd4663e1d"
 
-  url "https://github.com/Losses/rune/releases/download/v#{version}/Rune-v#{version}-macOS.dmg",
-      verified: "github.com/Losses/rune/"
+  url "https://github.com/Losses/rune/releases/download/v#{version}/Rune-v#{version}-macOS.dmg"
   name "Rune"
   desc "Player that blends classic design with modern technology"
   homepage "https://rune.not.ci/"
@@ -15,6 +14,7 @@ cask "rune-music" do
 
   auto_updates true
 
+  depends_on :macos
   app "Rune.app"
 
   zap trash: [

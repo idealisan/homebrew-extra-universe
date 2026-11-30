@@ -19,6 +19,7 @@ cask "keyviz" do
 
   auto_updates true
 
+  depends_on :macos
   app "keyviz.app"
 
   zap trash: [

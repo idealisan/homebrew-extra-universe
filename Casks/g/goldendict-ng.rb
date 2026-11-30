@@ -5,8 +5,7 @@ cask "goldendict-ng" do
   sha256 arm:   "ccceea42b8ceed5424a7578673fc422e9af72a30559dae33b504db83d6cf09f2",
          intel: "7d96da974fbcdb45a7bd225a379cb8ecfbfacaecd6935c0d45b858a7a0b51918"
 
-  url "https://github.com/xiaoyifang/goldendict-ng/releases/download/v#{version.csv.first}-#{version.csv.second}/GoldenDict-ng-#{version.csv.first}-Qt#{version.csv.third}-macOS-#{arch}.dmg",
-      verified: "github.com/xiaoyifang/goldendict-ng/"
+  url "https://github.com/xiaoyifang/goldendict-ng/releases/download/v#{version.csv.first}-#{version.csv.second}/GoldenDict-ng-#{version.csv.first}-Qt#{version.csv.third}-macOS-#{arch}.dmg"
   name "GoldenDict"
   desc "Next Generation GoldenDict"
   homepage "https://goldendict.org/"
@@ -26,14 +25,14 @@ cask "goldendict-ng" do
 
   auto_updates true
   conflicts_with cask: "goldendict"
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "GoldenDict-ng.app", target: "GoldenDict.app"
   # shim script (https://github.com/Homebrew/homebrew-cask/issues/18809)
   shimscript = "#{staged_path}/goldendict.wrapper.sh"
   binary shimscript, target: "goldendict"
 
-  preflight do
+  preflight_steps do
     File.write shimscript, <<~EOS
       #!/bin/sh
       exec '#{appdir}/GoldenDict.app/Contents/MacOS/goldendict' "$@"

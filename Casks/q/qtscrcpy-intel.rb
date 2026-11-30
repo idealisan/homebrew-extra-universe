@@ -22,6 +22,7 @@ cask "qtscrcpy-intel" do
 
   auto_updates true
 
+  depends_on :macos
   app "QtScrcpy.app"
 
   zap trash: "~/Library/Saved Application State/rankun.QtScrcpy.savedState"

@@ -14,6 +14,7 @@ cask "quickrecorder" do
 
   auto_updates true
 
+  depends_on :macos
   app "QuickRecorder.app"
 
   zap trash: [

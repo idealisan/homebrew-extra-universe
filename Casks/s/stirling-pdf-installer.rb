@@ -2,8 +2,7 @@ cask "stirling-pdf-installer" do
   version "3.5.0"
   sha256 "7d4a821084129e0c48be17811e7f6c3114c8b4cd605cae100b38d2d36e7a63a3"
 
-  url "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v#{version}/Stirling-PDF-mac-installer.dmg",
-      verified: "github.com/Stirling-Tools/Stirling-PDF/"
+  url "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v#{version}/Stirling-PDF-mac-installer.dmg"
   name "Stirling PDF"
   desc "Robust, locally hosted web-based PDF manipulation tool using Docker"
   homepage "https://stirlingpdf.com/"
@@ -13,7 +12,7 @@ cask "stirling-pdf-installer" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Stirling-PDF.app"
 

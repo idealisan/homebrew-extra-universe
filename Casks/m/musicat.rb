@@ -17,6 +17,7 @@ cask "musicat" do
 
   auto_updates true
 
+  depends_on :macos
   app "Musicat.app"
 
   zap trash: [

@@ -14,6 +14,7 @@ cask "freefilesync" do
 
   auto_updates true
 
+  depends_on :macos
   pkg "FreeFileSync_#{version}.pkg",
       choices: [
         {

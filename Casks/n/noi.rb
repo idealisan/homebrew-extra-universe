@@ -12,6 +12,7 @@ cask "noi" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "Noi.app"
 
   uninstall quit: "com.lencx.noi"

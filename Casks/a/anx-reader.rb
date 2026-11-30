@@ -12,6 +12,7 @@ cask "anx-reader" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "AnxReader.app"
 
   zap trash: [

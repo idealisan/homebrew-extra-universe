@@ -12,6 +12,7 @@ cask "nextchat" do
     strategy :github_latest
   end
 
+  depends_on :macos
   app "NextChat.app"
 
   uninstall quit: "com.yida.chatgpt.next.web"

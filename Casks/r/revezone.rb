@@ -2,8 +2,7 @@ cask "revezone" do
   version "1.0.0-alpha.18"
   sha256 "491b1a7ef3fc390420a5a2d5db39cb4cbf173cc7e488f58a079e01e16ade46fe"
 
-  url "https://github.com/revezone/revezone/releases/download/#{version}/revezone-#{version}-arm64.dmg",
-      verified: "github.com/revezone/revezone/"
+  url "https://github.com/revezone/revezone/releases/download/#{version}/revezone-#{version}-arm64.dmg"
   name "revezone"
   desc "Lightweight Local-First Graphic-Centric Productivity Tool"
   homepage "https://revezone.com/"
@@ -20,6 +19,7 @@ cask "revezone" do
 
   auto_updates true
 
+  depends_on :macos
   app "revezone.app"
 
   zap trash: [

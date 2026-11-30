@@ -27,7 +27,7 @@ cask "aerospace@beta" do
   # NOTE: conflicts_with formula: is a stub and is not yet functional. :(
   # https://github.com/Homebrew/homebrew-cask/issues/12822
   # conflicts_with formula: "aerospace-cli"
-  depends_on macos: ">= :ventura" # macOS 13
+  depends_on macos: :ventura # macOS 13
 
   app "AeroSpace-v#{version}/AeroSpace.app"
   binary "AeroSpace-v#{version}/bin/aerospace"
@@ -61,7 +61,7 @@ cask "aerospace@beta" do
   manpage "AeroSpace-v#{version}/manpage/aerospace-workspace.1"
   manpage "AeroSpace-v#{version}/manpage/aerospace.1"
 
-  postflight do
+  postflight_steps do
     system "xattr", "-d", "com.apple.quarantine", "#{staged_path}/AeroSpace-v#{version}/bin/aerospace"
   end
 

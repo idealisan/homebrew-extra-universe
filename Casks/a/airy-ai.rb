@@ -4,8 +4,7 @@ cask "airy-ai" do
   version "1.1.1"
   sha256 :no_check
 
-  url "https://electron-release-cdn.codefuture.top/download/flavor/Airy/latest/osx_#{arch}",
-      verified: "electron-release-cdn.codefuture.top/"
+  url "https://electron-release-cdn.codefuture.top/download/flavor/Airy/latest/osx_#{arch}"
   name "Airy"
   desc "Search Launcher Powered by AI"
   homepage "https://colink.in/"
@@ -16,6 +15,7 @@ cask "airy-ai" do
     strategy :header_match
   end
 
+  depends_on :macos
   app "Airy.app"
 
   zap trash: [

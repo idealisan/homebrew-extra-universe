@@ -2,8 +2,7 @@ cask "tinkertool" do
   version "10.2,eai5aujc1e2lo9jaq02v24eshl"
   sha256 "4eda2a040df4c5c7eefcd975c6164fcbf57704654090bcf290a298d251ac40a8"
 
-  url "https://www.bresink.biz/download3.php?PHPSESSID=#{version.csv.second}",
-      verified: "bresink.biz/"
+  url "https://www.bresink.biz/download3.php?PHPSESSID=#{version.csv.second}"
   name "TinkerTool"
   desc "Gives you access to additional system preference settings"
   homepage "https://bresink.com/osx/TinkerTool.html"
@@ -26,6 +25,7 @@ cask "tinkertool" do
     # end
   end
 
+  depends_on :macos
   app "TinkerTool.app"
 
   uninstall quit: "com.bresink.system.tinkertool"

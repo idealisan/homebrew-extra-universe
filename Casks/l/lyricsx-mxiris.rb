@@ -22,6 +22,7 @@ cask "lyricsx-mxiris" do
 
   conflicts_with cask: "lyricsx"
 
+  depends_on :macos
   app "LyricsX.app"
 
   zap trash: [

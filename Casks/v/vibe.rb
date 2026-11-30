@@ -17,6 +17,7 @@ cask "vibe" do
 
   auto_updates true
 
+  depends_on :macos
   app "vibe.app"
 
   zap trash: [

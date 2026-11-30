@@ -2,8 +2,7 @@ cask "gopeed" do
   version "2.0.0"
   sha256 "2917947317f5faa1e0dfdd57e593ce33889c93e67c8604a94cd4abe76658ecb0"
 
-  url "https://github.com/GopeedLab/gopeed/releases/download/v#{version}/Gopeed-v#{version}-macos.dmg",
-      verified: "github.com/GopeedLab/gopeed/"
+  url "https://github.com/GopeedLab/gopeed/releases/download/v#{version}/Gopeed-v#{version}-macos.dmg"
   name "Gopeed"
   desc "High speed downloader that supports all platforms"
   homepage "https://gopeed.com/"
@@ -15,6 +14,7 @@ cask "gopeed" do
 
   auto_updates true
 
+  depends_on :macos
   app "Gopeed.app"
 
   zap trash: [
