@@ -1,12 +1,13 @@
 class OpencodeLark < Formula
   desc "Feishu/Lark bridge for local OpenCode sessions"
   homepage "https://github.com/idealisan/opencode-lark"
-  version "0.5.1"
+  version "0.5.1-3e75c15"
 
   # Our fork adds OpenCode v2 Basic auth, Lark international domain support,
-  # and local-timezone log timestamps. Pinned to the v0.5.1 release commit.
-  url "https://github.com/idealisan/opencode-lark/archive/869eec74c4b333dc070e6f38889ca468e3eddb5c.tar.gz"
-  sha256 "db9c5f6d621fb0f999fd286d2682c7814e5f52937bb895178740e4f1a69b89cd"
+  # local-timezone log timestamps, and an explicit Feishu/Lark platform picker
+  # in `init`. Pinned to commit 3e75c15 (just after v0.5.1).
+  url "https://github.com/idealisan/opencode-lark/archive/3e75c15c861a9fdf6f33e5e21b5eed63ae51cc4c.tar.gz"
+  sha256 "dff635c8b260f405f858683aeaf64a74efc1f2c2fc1a46169679bb7884c2592d"
 
   depends_on "bun"
 
