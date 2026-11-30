@@ -28,9 +28,9 @@ env:
 jobs:
   tap-syntax:
     if: "!contains(github.event.head_commit.message, 'skip-build')"
-    runs-on: ubuntu-22.04
-    container:
-      image: ghcr.io/homebrew/ubuntu22.04:master
+    # Casks are macOS-only: running tap-syntax in a Linux container marks every
+    # cask as "Invalid cask (Linux on Intel x86_64)" and fails the job.
+    runs-on: macos-latest
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
