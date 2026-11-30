@@ -37,7 +37,7 @@ jobs:
 
       - name: Tap this repository
         run: |
-          brew tap idealisan/extra-universe "$(pwd)"
+          brew tap idealisan/extra-universe
           brew trust idealisan/extra-universe
 
       - name: Install every cask
@@ -72,7 +72,7 @@ jobs:
 
       - name: Tap this repository
         run: |
-          brew tap idealisan/extra-universe "$(pwd)"
+          brew tap idealisan/extra-universe
           brew trust idealisan/extra-universe
 
       - name: Install every formula
