@@ -15,6 +15,7 @@ cask "gopeed" do
   auto_updates true
 
   depends_on :macos
+
   app "Gopeed.app"
 
   zap trash: [

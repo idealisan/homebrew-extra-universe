@@ -13,6 +13,7 @@ cask "nextchat" do
   end
 
   depends_on :macos
+
   app "NextChat.app"
 
   uninstall quit: "com.yida.chatgpt.next.web"

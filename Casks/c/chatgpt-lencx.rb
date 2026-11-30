@@ -16,6 +16,7 @@ cask "chatgpt-lencx" do
   conflicts_with cask: "chatgpt"
 
   depends_on :macos
+
   app "ChatGPT.app"
 
   uninstall quit: "com.lencx.chatgpt"

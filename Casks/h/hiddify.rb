@@ -15,12 +15,8 @@ cask "hiddify" do
   auto_updates true
 
   depends_on :macos
-  app "Hiddify.app"
 
-  preflight_steps do
-    system_command "xattr",
-                   args: ["-cr", "#{staged_path}/Hiddify.app"]
-  end
+  app "Hiddify.app"
 
   zap trash: [
     "~/Library/Application Support/app.hiddify.com",

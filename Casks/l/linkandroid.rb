@@ -18,6 +18,7 @@ cask "linkandroid" do
   auto_updates true
 
   depends_on :macos
+
   app "LinkAndroid.app"
 
   zap trash: [

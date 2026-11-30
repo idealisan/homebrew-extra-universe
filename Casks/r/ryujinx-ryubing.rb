@@ -13,6 +13,7 @@ cask "ryujinx-ryubing" do
   end
 
   depends_on :macos
+
   app "ryujinx.app"
 
   zap trash: [

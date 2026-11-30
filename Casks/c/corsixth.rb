@@ -16,6 +16,7 @@ cask "corsixth" do
   end
 
   depends_on :macos
+
   app "CorsixTH.app"
 
   zap trash: [

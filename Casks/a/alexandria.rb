@@ -13,6 +13,7 @@ cask "alexandria" do
   end
 
   depends_on :macos
+
   app "Alexandria.app"
 
   zap trash: [

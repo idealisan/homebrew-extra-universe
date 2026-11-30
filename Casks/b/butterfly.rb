@@ -13,6 +13,7 @@ cask "butterfly" do
   end
 
   depends_on :macos
+
   app "Butterfly.app"
 
   zap trash: [

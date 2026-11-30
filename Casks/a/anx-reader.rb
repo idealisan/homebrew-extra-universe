@@ -13,6 +13,7 @@ cask "anx-reader" do
   end
 
   depends_on :macos
+
   app "AnxReader.app"
 
   zap trash: [

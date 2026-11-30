@@ -16,6 +16,7 @@ cask "airy-ai" do
   end
 
   depends_on :macos
+
   app "Airy.app"
 
   zap trash: [

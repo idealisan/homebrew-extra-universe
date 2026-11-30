@@ -8,6 +8,7 @@ cask "svstudio2-pro" do
   homepage "https://dreamtonics.com/synthesizerv/"
 
   depends_on :macos
+
   pkg "svstudio2-pro-setup-latest.pkg"
 
   uninstall pkgutil: [

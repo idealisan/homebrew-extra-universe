@@ -16,8 +16,8 @@ cask "userpref-mcp-stdio" do
   end
 
   depends_on :macos
-  binary "userpref-mcp-stdio_#{arch}", target: "userpref-mcp-stdio"
 
+  binary "userpref-mcp-stdio_#{arch}", target: "userpref-mcp-stdio"
 
   caveats <<~EOS
     This is the stdio variant: your MCP client launches it and speaks MCP over

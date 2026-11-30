@@ -12,11 +12,6 @@ cask "stash-nsfw" do
 
   binary "stash-macos", target: "stash-nsfw"
 
-  postflight_steps do
-    system_command "chmod", args: ["+x", "#{staged_path}/stash-macos"]
-    system_command "xattr", args: ["-cr", "#{staged_path}/stash-macos"]
-  end
-
   service do
     run [opt_bin/"stash-nsfw", "--config", "#{Dir.home}/.stash/config.yml"]
     keep_alive true

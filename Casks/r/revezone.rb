@@ -20,6 +20,7 @@ cask "revezone" do
   auto_updates true
 
   depends_on :macos
+
   app "revezone.app"
 
   zap trash: [

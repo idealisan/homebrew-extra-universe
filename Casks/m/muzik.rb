@@ -18,6 +18,7 @@ cask "muzik" do
   auto_updates true
 
   depends_on :macos
+
   app "muzik-offline.app"
 
   zap trash: [

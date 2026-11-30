@@ -21,6 +21,7 @@ cask "ryujinx" do
   end
 
   depends_on :macos
+
   app "ryujinx.app"
 
   zap trash: [

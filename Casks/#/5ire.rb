@@ -16,6 +16,7 @@ cask "5ire" do
   end
 
   depends_on :macos
+
   app "5ire.app"
 
   zap trash: [

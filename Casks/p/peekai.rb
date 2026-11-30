@@ -18,6 +18,7 @@ cask "peekai" do
   auto_updates true
 
   depends_on :macos
+
   app "Peek.app"
 
   zap trash: [

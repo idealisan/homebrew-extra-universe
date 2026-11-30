@@ -17,17 +17,6 @@ cask "android-platform-tools" do
   binary "platform-tools/mke2fs"
   binary "platform-tools/systrace"
 
-  postflight_steps do
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/adb"]
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/fastboot"]
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/dmtracedump"]
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/etc1tool"]
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/hprof-conv"]
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/mke2fs"]
-    system_command "chmod", args: ["+x", "#{staged_path}/platform-tools/systrace"]
-    system_command "xattr", args: ["-cr", "#{staged_path}/platform-tools"]
-  end
-
   zap trash: [
     "~/Library/Android/sdk/platform-tools",
     "~/.android",

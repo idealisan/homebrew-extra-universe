@@ -15,6 +15,7 @@ cask "dropclock" do
   auto_updates true
 
   depends_on :macos
+
   app "Dropclock.app"
 
   zap trash: [

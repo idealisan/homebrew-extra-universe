@@ -61,10 +61,6 @@ cask "aerospace@beta" do
   manpage "AeroSpace-v#{version}/manpage/aerospace-workspace.1"
   manpage "AeroSpace-v#{version}/manpage/aerospace.1"
 
-  postflight_steps do
-    system "xattr", "-d", "com.apple.quarantine", "#{staged_path}/AeroSpace-v#{version}/bin/aerospace"
-  end
-
   zap trash: [
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/bobko.aerospace",
     "~/Library/Preferences/bobko.aerospace.plist",

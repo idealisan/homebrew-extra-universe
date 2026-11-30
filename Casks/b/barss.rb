@@ -13,6 +13,7 @@ cask "barss" do
   end
 
   depends_on :macos
+
   app "baRSS.app"
 
   zap trash: [

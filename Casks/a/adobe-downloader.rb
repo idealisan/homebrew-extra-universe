@@ -13,6 +13,7 @@ cask "adobe-downloader" do
   end
 
   depends_on :macos
+
   app "Adobe Downloader.app"
 
   zap trash: [

@@ -18,6 +18,7 @@ cask "scrcpy-mask" do
   auto_updates true
 
   depends_on :macos
+
   app "scrcpy-mask.app"
 
   zap trash: [

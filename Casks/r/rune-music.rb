@@ -15,6 +15,7 @@ cask "rune-music" do
   auto_updates true
 
   depends_on :macos
+
   app "Rune.app"
 
   zap trash: [

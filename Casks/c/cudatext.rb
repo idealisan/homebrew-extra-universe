@@ -16,12 +16,8 @@ cask "cudatext" do
   end
 
   depends_on :macos
-  app "CudaText.app"
 
-  preflight_steps do
-    system_command "xattr",
-                   args: ["-cr", "#{staged_path}/CudaText.app"]
-  end
+  app "CudaText.app"
 
   zap trash: [
     "~/Library/Application Support/CudaText",

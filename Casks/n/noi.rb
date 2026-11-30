@@ -13,6 +13,7 @@ cask "noi" do
   end
 
   depends_on :macos
+
   app "Noi.app"
 
   uninstall quit: "com.lencx.noi"

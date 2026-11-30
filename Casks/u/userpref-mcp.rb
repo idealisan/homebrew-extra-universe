@@ -16,8 +16,8 @@ cask "userpref-mcp" do
   end
 
   depends_on :macos
-  binary "userpref-mcp_#{arch}", target: "userpref-mcp"
 
+  binary "userpref-mcp_#{arch}", target: "userpref-mcp"
 
   caveats <<~EOS
     Homebrew's `brew services` auto-start support is provided by the formula

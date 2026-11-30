@@ -15,6 +15,7 @@ cask "openai-translator" do
   auto_updates true
 
   depends_on :macos
+
   app "OpenAI Translator.app"
 
   zap trash: [
