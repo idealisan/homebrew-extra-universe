@@ -1,6 +1,6 @@
 cask "anx-reader" do
-  version "1.5.0"
-  sha256 "d966d9cbf01d066f6202b671983f3034785d459b440c308a3a4cbbd3e77bea70"
+  version "1.14.0"
+  sha256 "3fc92956b2a51cb1b12c677abb01e0464a8599b76f50aa2ca850e49116fa888a"
 
   url "https://github.com/Anxcye/anx-reader/releases/download/v#{version}/Anx-Reader-macos-#{version}.dmg"
   name "AnxReader"

@@ -1,6 +1,6 @@
 cask "gopeed" do
-  version "1.7.0"
-  sha256 "72a4b307c6d0a34e0318d7fce9c61a1ab857407f18f845fc6b007d7911aae7cc"
+  version "2.0.0"
+  sha256 "2917947317f5faa1e0dfdd57e593ce33889c93e67c8604a94cd4abe76658ecb0"
 
   url "https://github.com/GopeedLab/gopeed/releases/download/v#{version}/Gopeed-v#{version}-macos.dmg",
       verified: "github.com/GopeedLab/gopeed/"

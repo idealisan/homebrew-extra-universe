@@ -1,7 +1,7 @@
 cask "openstudio" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.9.0,c77fbb9569"
+  version "3.11.0"
   sha256 arm:   "dd87ea981e63b245084e072257478d7b8dccc74ff816c99bb1e3d1981eafaccc",
          intel: "a81803bb704f860a21de73b74cc9b0101c7344cbbe28e4de1ab2edfffae0a45b"
 

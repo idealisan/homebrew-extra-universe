@@ -1,9 +1,9 @@
 cask "lrcget" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.3"
-  sha256 arm:   "c649a140ee32a3f8caa7261b838ff34dd315f3ab5f9416e8acbd336eb7484461",
-         intel: "abaf6b6e5ba8e0073201d722a4fe63c1001243b9441ff5f8f4b683b23b780142"
+  version "2.2.2"
+  sha256 arm:   "6e168e36b437254df77d8e3da5d7756d606db556aa0045ef1bc1a2fc532d3cd2",
+         intel: "92157490ba38a23dd97180aeaea0137360eb9906127b99e429cd055cdec4d354"
 
   url "https://github.com/tranxuanthang/lrcget/releases/download/#{version}/LRCGET_#{version}_#{arch}.dmg"
   name "LRCGET"

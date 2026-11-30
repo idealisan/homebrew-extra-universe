@@ -1,5 +1,5 @@
 cask "stirling-pdf-installer" do
-  version "0.45.6"
+  version "3.5.0"
   sha256 "7d4a821084129e0c48be17811e7f6c3114c8b4cd605cae100b38d2d36e7a63a3"
 
   url "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v#{version}/Stirling-PDF-mac-installer.dmg",

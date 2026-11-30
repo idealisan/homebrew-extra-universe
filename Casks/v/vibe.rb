@@ -1,9 +1,9 @@
 cask "vibe" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.0.5"
-  sha256 arm:   "7185fc4d36b39f79bdae4f340c940bee92c64f26fefb7fa1a048793f93d5a21c",
-         intel: "071e804c7c7a3dee14cfee02b30c56b23cba16b03de62daa245cceb23d897d11"
+  version "3.3.8"
+  sha256 arm:   "48dd4ffd5b4fc6a9466fc2b68ee04d398e794404758577e46f27163614138a39",
+         intel: "03a0ba397014c7b030824ee05b0f496ce0285407a16fba570b8833394ea731c3"
 
   url "https://github.com/thewh1teagle/vibe/releases/download/v#{version}/vibe_#{version}_#{arch}.dmg"
   name "vibe"

@@ -1,26 +1,26 @@
 class SunRay < Formula
   desc "Xray-core proxy client with a native GUI (Linux desktop build)"
   homepage "https://github.com/idealisan/sun-ray/"
-  version "0.20.21"
+  version "0.20.22"
 
   on_macos do
     # The macOS release is a GUI .app; the `sun-ray` cask installs it into
     # /Applications. This URL keeps the formula loadable on all systems.
     url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-darwin-arm64.zip"
-    sha256 "987ad9642883992f27ed3143533ed83e786c7f1e5231696dacda90d2facfdbb9"
+    sha256 "042660260689505c5951bf210c7287d7bac9b0bbcd1f04f4b09f3c2002d8c12e"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-linux-amd64"
-      sha256 "c1645fbc6d5b11c42b40d0fda68dfa3943221520d060edc5b9a86521859c7b54"
+      sha256 "762c89704395fef1aece7ff4ae15378378fb47599da52deaf3c458b73ed550af"
     end
 
     on_arm do
       # Upstream ships no native GUI binary for linux/arm64; the web UI build
       # is the closest desktop experience there.
       url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-webui-linux-arm64"
-      sha256 "54e32109d284ad4d7bffa413bb638101d619510e5d6c320e59805e659000de7f"
+      sha256 "f25a9aaae246ef8a609a67b8f99b4b01b255d42a0e339a3d8861e5a20f66800b"
     end
   end
 

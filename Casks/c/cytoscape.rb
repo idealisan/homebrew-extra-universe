@@ -1,7 +1,7 @@
 cask "cytoscape" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.10.3"
+  version "3.10.5"
   sha256 arm:   "246d0a9137b33f1381976a8b12caa3810d8593e3b86e7801a48836e2dafa64fd",
          intel: "195a6a9e3ac1e70673222b4075db23ba1b357fa2026b1a2e5f2168b8ddd4eacb"
 

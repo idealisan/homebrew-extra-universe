@@ -1,7 +1,7 @@
 cask "goldendict-ng" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "25.05.0,Release.2a2b0e16,6.7.2"
+  version "26.11.1"
   sha256 arm:   "ccceea42b8ceed5424a7578673fc422e9af72a30559dae33b504db83d6cf09f2",
          intel: "7d96da974fbcdb45a7bd225a379cb8ecfbfacaecd6935c0d45b858a7a0b51918"
 

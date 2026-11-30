@@ -1,6 +1,6 @@
 cask "barss" do
-  version "1.2.2"
-  sha256 "e58add78e127c1673a3f8e1c8904ffaf77473a54895ffeb94effc2d4000500f8"
+  version "1.6.2"
+  sha256 "a26b3ae95a9c109f98a5cf8195d66cbb6a98f9bd8d8de1f4ad1932650acf2d1c"
 
   url "https://github.com/relikd/baRSS/releases/download/v#{version}/baRSS_#{version}.zip",
       verified: "github.com/relikd/baRSS/"

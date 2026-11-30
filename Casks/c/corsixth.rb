@@ -1,7 +1,7 @@
 cask "corsixth" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.68.0"
+  version "0.70.3"
   sha256 arm:   "60b1a94f94e0aaf2cbd2dcd865287cf2332610e474a851681c17a8b586e5ae03",
          intel: "195a6a9e3ac1e70673222b4075db23ba1b357fa2026b1a2e5f2168b8ddd4eacb"
 

@@ -1,9 +1,9 @@
 cask "musicat" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.12.0"
-  sha256 arm:   "2c7e0ce9f1b45472b412f39f584423e99bdbe2d1a832495a23468f863306d221",
-         intel: "88c4086e5258e02afe13d65b7b98f3674949f8a4619b334d38d680c6a6328c2c"
+  version "0.17.2"
+  sha256 arm:   "dfaea82f34bf6817dc6d7a97cc90bbe07d83d82ceffb7c797c0d8e70ee815a28",
+         intel: "f0970ea117715d9b123ee3905f77e88159b58a9250ecc157a0574ca1f40bbeb1"
 
   url "https://github.com/basharovV/musicat/releases/download/v#{version}/Musicat_#{version}_#{arch}.dmg"
   name "Musicat"

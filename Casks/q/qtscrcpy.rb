@@ -1,5 +1,5 @@
 cask "qtscrcpy" do
-  version "3.1.3,6.5.3"
+  version "4.2.1"
   sha256 "0bfe4178e755556804a1b7c46be5bde0d444ef2a0046346b445e7089d797f8a5"
 
   url "https://github.com/barry-ran/QtScrcpy/releases/download/v#{version.csv.first}/QtScrcpy-mac-arm64-Qt#{version.csv.second}-v#{version.csv.first}.dmg"

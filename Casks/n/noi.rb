@@ -1,5 +1,5 @@
 cask "noi" do
-  version "0.4.0"
+  version "1.1.0"
   sha256 "8cfac99a877a4f9641b53afaf0dc1bc02f3eb9fb2994721ac396c84988cf0aa8"
 
   url "https://github.com/lencx/Noi/releases/download/v#{version}/Noi_macos_#{version}-arm64.dmg"

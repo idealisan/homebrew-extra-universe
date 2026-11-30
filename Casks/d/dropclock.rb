@@ -1,6 +1,6 @@
 cask "dropclock" do
-  version "1.4"
-  sha256 "08d517b07609d3d95f6c2ffba056b0368b6e05a698314030b661d24d36888045"
+  version "1.10"
+  sha256 "5b91319e55f5173c434239b2e4bee743426f3f08b38408c74c0fea0d558f90c0"
 
   url "https://github.com/WrkX/Dropclock/releases/download/#{version}/Dropclock.dmg"
   name "ChatGPT"

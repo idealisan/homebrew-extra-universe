@@ -1,5 +1,5 @@
 cask "stash-nsfw" do
-  version "0.28.1"
+  version "0.32.0"
   sha256 :no_check
 
   url "https://github.com/stashapp/stash/releases/download/v#{version}/stash-macos"

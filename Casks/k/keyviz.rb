@@ -1,5 +1,5 @@
 cask "keyviz" do
-  version "2.0.0a2"
+  version "2.1.2"
   sha256 "ac50b8a00b2b8e4cd4f5dc020b574bb304d1191eb3e4510da50231076be8b86f"
 
   url "https://github.com/mulaRahul/keyviz/releases/download/v#{version}/keyviz-v#{version}-macos.dmg"

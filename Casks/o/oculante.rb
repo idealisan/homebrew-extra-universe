@@ -1,5 +1,5 @@
 cask "oculante" do
-  version "0.9.2"
+  version "0.9.6"
   sha256 "c17742e6ebb28eb27f4696e43f5cb1446ac5636be83f051a2ddd60817500f698"
 
   url "https://github.com/woelper/oculante/releases/download/#{version}/oculante_mac_universal.zip"

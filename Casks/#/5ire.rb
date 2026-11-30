@@ -1,7 +1,7 @@
 cask "5ire" do
   arch arm: "-arm64", intel: ""
 
-  version "0.10.1"
+  version "0.15.4"
   sha256 arm:   "91632dd596d5ec3a08cff5708dcf682e31a6526495175203c0e468436539b497",
          intel: "86f752146232ac76f879a231b7012dd1ecc9c69ff89c87fd0614c653929e623a"
 

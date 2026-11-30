@@ -1,6 +1,6 @@
 cask "adobe-downloader" do
-  version "2.0.2"
-  sha256 "dc024dd7a352246d70890092dc14515451a5b0dac9f6d1c8fd0d00f05f581d78"
+  version "3.2.0"
+  sha256 "3857bcb7a79830111878fc645bffc381af890e492446ece0473d35379ce694e1"
 
   url "https://github.com/X1a0He/Adobe-Downloader/releases/download/#{version}/Adobe.Downloader.dmg"
   name "Adobe Downloader"

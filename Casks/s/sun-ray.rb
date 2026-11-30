@@ -1,6 +1,6 @@
 cask "sun-ray" do
-  version "0.20.21"
-  sha256 "d677b01db9abb22f7dbf2933bb773f0053bf6349f1a9213b015f66edbba9cdac"
+  version "0.20.22"
+  sha256 "2afc4b1f2ccaed6df643b4129c18418537e82b13d8aa1635850b7c195ed666f2"
 
   url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-#{version}-arm64.dmg",
       verified: "github.com/idealisan/sun-ray/"

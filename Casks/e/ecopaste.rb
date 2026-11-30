@@ -1,9 +1,9 @@
 cask "ecopaste" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "323dfa9bfb088e44ff5f9cd2e0d7f6e402f2eb9010a017faa22bd1653837cfed",
-         intel: "adc0550f8ffbe37215eeab05f2851ce6b0a8e636518df882a720e06620459876"
+  version "1.1.0"
+  sha256 arm:   "cfdeaaeb92c59903db801c0d12901424c8e4f14d6e2bba40a1f83384c3224c1b",
+         intel: "a431d5cc02e63f6172a8da1606ffef16dfb75a30c2e0ba3d928061154742ac0d"
 
   url "https://github.com/EcoPasteHub/EcoPaste/releases/download/v#{version}/EcoPaste_#{version}_#{arch}.dmg"
   name "EcoPaste"

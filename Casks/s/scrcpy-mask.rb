@@ -1,7 +1,7 @@
 cask "scrcpy-mask" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.0"
+  version "0.9.0"
   sha256 arm:   "18eab001e121f01dc6243a71c04280d4a8f40b25fc15f62a6ccd6765aef32ddb",
          intel: "c0120a15ecef004302eba6262a3dfa8dbd24a4a22c3816af2070014b830a5e20"
 

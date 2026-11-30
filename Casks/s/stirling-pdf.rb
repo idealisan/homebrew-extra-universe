@@ -1,6 +1,6 @@
 cask "stirling-pdf" do
-  version "0.46.0"
-  sha256 "b46a7f7dfbeee10cb28475fc5bf7106d822ee157e0681216c3ece97692306368"
+  version "3.5.0"
+  sha256 "53e2cd9fd3b8b8beaaab7e6c2c929c80f6f355326418e6703790ed412e2afca9"
 
   url "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v#{version}/Stirling-PDF.jar",
       verified: "github.com/Stirling-Tools/Stirling-PDF/"
