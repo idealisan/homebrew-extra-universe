@@ -13,7 +13,6 @@ cask "freefilesync" do
   end
 
   auto_updates true
-
   depends_on :macos
 
   pkg "FreeFileSync_#{version}.pkg",

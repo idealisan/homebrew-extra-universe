@@ -14,7 +14,6 @@ cask "chatgpt-lencx" do
 
   auto_updates true
   conflicts_with cask: "chatgpt"
-
   depends_on :macos
 
   app "ChatGPT.app"

@@ -21,7 +21,6 @@ cask "lyricsx-mxiris" do
   end
 
   conflicts_with cask: "lyricsx"
-
   depends_on :macos
 
   app "LyricsX.app"

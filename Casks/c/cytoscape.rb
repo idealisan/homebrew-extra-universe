@@ -16,6 +16,8 @@ cask "cytoscape" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   installer script: {
     executable: "Cytoscape Installer.app/Contents/MacOS/JavaApplicationStub",
     args:       ["-q"],

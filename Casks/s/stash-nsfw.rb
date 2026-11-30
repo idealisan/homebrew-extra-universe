@@ -12,13 +12,6 @@ cask "stash-nsfw" do
 
   binary "stash-macos", target: "stash-nsfw"
 
-  service do
-    run [opt_bin/"stash-nsfw", "--config", "#{Dir.home}/.stash/config.yml"]
-    keep_alive true
-    working_dir Dir.home
-    log_path "/usr/local/var/log/stash-nsfw.log"
-    error_log_path "/usr/local/var/log/stash-nsfw.err"
-  end
 
   zap trash: [
     "~/.stash",
