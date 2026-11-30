@@ -31,8 +31,6 @@ jobs:
     runs-on: ubuntu-22.04
     container:
       image: ghcr.io/homebrew/ubuntu22.04:master
-    env:
-      HOMEBREW_SIMULATE_MACOS_ON_LINUX: 1
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
@@ -40,7 +38,6 @@ jobs:
         with:
           core: false
           cask: false
-          test-bot: true
 
       - run: brew test-bot --only-tap-syntax
 
@@ -62,7 +59,6 @@ jobs:
         with:
           core: false
           cask: false
-          test-bot: false
 
       - name: Brew Tap
         uses: ./.github/actions/brew-tap
@@ -70,12 +66,12 @@ jobs:
       - name: Git Cred
         uses: ./.github/actions/git-cred
         with:
-          HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.HOMEBREW_GITHUB_API_TOKEN }}
+          HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
 
       - name: Bump
         env:
           HOMEBREW_DEVELOPER: '1'
-          HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.HOMEBREW_GITHUB_API_TOKEN }}
+          HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
         shell: bash -ieo pipefail {0}
         run: |
           rsync -lrv --exclude=.git "$(pwd)" "$(brew --repository idealisan/extra-universe)"

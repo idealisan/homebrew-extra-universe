@@ -69,7 +69,6 @@ jobs:
         with:
           core: true
           cask: false
-          test-bot: false
 
       - name: Tap this repository
         run: |
