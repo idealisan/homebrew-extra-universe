@@ -18,8 +18,9 @@ cask "android-platform-tools" do
   binary "platform-tools/systrace"
 
   zap trash: [
-    "~/Library/Android/sdk/platform-tools",
-    "~/.android",
+
+    "~/.android"
+    "~/Library/Android/sdk/platform-tools"
   ]
 
   caveats <<~EOS

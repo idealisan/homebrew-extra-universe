@@ -12,14 +12,14 @@ cask "stash-nsfw" do
 
   binary "stash-macos", target: "stash-nsfw"
 
-
   zap trash: [
-    "~/.stash",
-    "~/Library/Application Support/Stash",
-    "/usr/local/var/log/stash-nsfw.log",
-    "/usr/local/var/log/stash-nsfw.err",
-    "/opt/homebrew/var/log/stash-nsfw.log",
-    "/opt/homebrew/var/log/stash-nsfw.err",
+
+    "/opt/homebrew/var/log/stash-nsfw.err"
+    "/opt/homebrew/var/log/stash-nsfw.log"
+    "/usr/local/var/log/stash-nsfw.err"
+    "/usr/local/var/log/stash-nsfw.log"
+    "~/.stash"
+    "~/Library/Application Support/Stash"
   ]
 
   caveats <<~EOS
