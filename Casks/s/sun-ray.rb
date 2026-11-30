@@ -22,6 +22,6 @@ cask "sun-ray" do
   zap trash: [
     "~/Library/Application Support/com.idealisan.sunray",
     "~/Library/Preferences/com.idealisan.sunray.plist",
-    "~/Library/Saved Application State/com.idealisan.sunray.savedState",
+    "~/Library/Saved Application State/com.idealisan.sunray.savedState"
   ]
 end

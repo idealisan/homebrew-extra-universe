@@ -27,6 +27,6 @@ cask "ecopaste" do
     "~/Library/Caches/com.ayangweb.EcoPaste",
     "~/Library/Logs/com.ayangweb.EcoPaste",
     "~/Library/Preferences/com.ayangweb.EcoPaste.plist",
-    "~/Library/WebKit/com.ayangweb.EcoPaste",
+    "~/Library/WebKit/com.ayangweb.EcoPaste"
   ]
 end

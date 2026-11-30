@@ -27,6 +27,6 @@ cask "musicat" do
     "~/Library/Caches/Musicat",
     "~/Library/Logs/Musicat",
     "~/Library/Preferences/Musicat.plist",
-    "~/Library/WebKit/Musicat",
+    "~/Library/WebKit/Musicat"
   ]
 end

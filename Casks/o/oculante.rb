@@ -20,6 +20,6 @@ cask "oculante" do
   zap trash: [
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/com.github.woelper.oculante",
     "~/Library/Application Support/oculante",
-    "~/Library/Saved Application State/com.github.woelper.oculante.savedState",
+    "~/Library/Saved Application State/com.github.woelper.oculante.savedState"
   ]
 end

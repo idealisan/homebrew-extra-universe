@@ -25,6 +25,6 @@ cask "keyviz" do
   zap trash: [
     "/private/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/com.example.keyviz",
     "~/Library/Application Scripts/com.example.keyviz",
-    "~/Library/Containers/com.example.keyviz",
+    "~/Library/Containers/com.example.keyviz"
   ]
 end

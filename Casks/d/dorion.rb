@@ -29,6 +29,6 @@ cask "dorion" do
     "~/Library/HTTPStorages/com.spikehd.dorion.binarycookies",
     "~/Library/Preferences/com.dorion.plist",
     "~/Library/Saved Application State/com.dorion.savedState",
-    "~/Library/WebKit/com.spikehd.dorion",
+    "~/Library/WebKit/com.spikehd.dorion"
   ]
 end

@@ -24,6 +24,6 @@ cask "airy-ai" do
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.aloha.airy.sfl*",
     "~/Library/Logs/airy",
     "~/Library/Preferences/com.aloha.airy.plist",
-    "~/Library/Saved Application State/com.aloha.airy.savedState",
+    "~/Library/Saved Application State/com.aloha.airy.savedState"
   ]
 end

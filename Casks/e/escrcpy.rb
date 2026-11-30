@@ -21,9 +21,8 @@ cask "escrcpy" do
   app "Escrcpy.app"
 
   zap trash: [
-
-    "~/Library/Application Support/escrcpy"
-    "~/Library/Preferences/org.viarotel.escrcpy.plist"
+    "~/Library/Application Support/escrcpy",
+    "~/Library/Preferences/org.viarotel.escrcpy.plist",
     "~/Library/logs/escrcpy"
   ]
 end

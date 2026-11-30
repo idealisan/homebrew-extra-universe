@@ -26,6 +26,6 @@ cask "chatgpt-lencx" do
     "~/Library/HTTPStorages/com.lencx.chatgpt.binarycookies",
     "~/Library/Preferences/com.lencx.chatgpt.plist",
     "~/Library/Saved Application State/com.lencx.chatgpt.savedState",
-    "~/Library/WebKit/com.lencx.chatgpt",
+    "~/Library/WebKit/com.lencx.chatgpt"
   ]
 end

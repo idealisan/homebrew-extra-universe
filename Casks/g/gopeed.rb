@@ -19,6 +19,6 @@ cask "gopeed" do
 
   zap trash: [
     "~/Library/Application Scripts/com.gopeed",
-    "~/Library/Containers/com.gopeed",
+    "~/Library/Containers/com.gopeed"
   ]
 end

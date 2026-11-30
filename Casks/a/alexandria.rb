@@ -23,6 +23,6 @@ cask "alexandria" do
     "~/Library/Caches/com.btpf.alexandria",
     "~/Library/Preferences/com.btpf.alexandria.plist",
     "~/Library/Saved Application State/com.btpf.alexandria.savedState",
-    "~/Library/WebKit/com.btpf.alexandria",
+    "~/Library/WebKit/com.btpf.alexandria"
   ]
 end

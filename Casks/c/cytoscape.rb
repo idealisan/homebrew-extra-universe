@@ -35,6 +35,6 @@ cask "cytoscape" do
     "~/Library/Preferences/com.install4j.5211-3645-3154-2580.3.plist",
     "~/Library/Preferences/com.install4j.5211-3645-3154-2580.uninstaller.plist",
     "~/Library/Saved Application State/com.install4j.5211-3645-3154-2580.3.savedState",
-    "~/Library/Saved Application State/com.install4j.5211-3645-3154-2580.uninstaller.savedState",
+    "~/Library/Saved Application State/com.install4j.5211-3645-3154-2580.uninstaller.savedState"
   ]
 end

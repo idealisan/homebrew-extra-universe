@@ -19,6 +19,6 @@ cask "stirling-pdf-installer" do
   zap trash: [
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/com.stirling.software.pdf",
     "~/Library/Application Support/Stirling-PDF",
-    "~/Library/Preferences/com.stirling.software.pdf.plist",
+    "~/Library/Preferences/com.stirling.software.pdf.plist"
   ]
 end

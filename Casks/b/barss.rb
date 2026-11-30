@@ -18,6 +18,6 @@ cask "barss" do
 
   zap trash: [
     "~/Library/Application Scripts/de.relikd.baRSS",
-    "~/Library/Containers/de.relikd.baRSS",
+    "~/Library/Containers/de.relikd.baRSS"
   ]
 end

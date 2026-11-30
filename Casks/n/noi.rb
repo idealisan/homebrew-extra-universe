@@ -23,6 +23,6 @@ cask "noi" do
     "~/Library/Logs/Noi",
     "~/Library/Preferences/com.electron.noi.plist",
     "~/Library/Preferences/com.lencx.noi.plist",
-    "~/Library/Saved Application State/com.electron.noi.savedState",
+    "~/Library/Saved Application State/com.electron.noi.savedState"
   ]
 end

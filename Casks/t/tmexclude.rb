@@ -20,6 +20,6 @@ cask "tmexclude" do
   zap trash: [
     "~/Library/Application Support/me.lightquantum.tmexclude",
     "~/Library/Preferences/me.lightquantum.tmexclude.plist",
-    "~/Library/Saved Application State/me.lightquantum.tmexclude.savedState",
+    "~/Library/Saved Application State/me.lightquantum.tmexclude.savedState"
   ]
 end

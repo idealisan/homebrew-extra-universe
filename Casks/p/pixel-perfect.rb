@@ -20,7 +20,7 @@ cask "pixel-perfect" do
   zap trash: [
     "~/Library/Caches/com.mac.PixelPerfect",
     "~/Library/HTTPStorages/com.mac.PixelPerfect",
-    "~/Library/Preferences/com.mac.PixelPerfect.plist",
+    "~/Library/Preferences/com.mac.PixelPerfect.plist"
   ]
 
   caveats <<~EOS

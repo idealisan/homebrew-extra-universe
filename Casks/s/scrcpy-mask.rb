@@ -24,6 +24,6 @@ cask "scrcpy-mask" do
     "~/Library/Application Support/com.akichase.mask",
     "~/Library/Caches/com.akichase.mask",
     "~/Library/Saved Application State/com.akichase.mask.savedState",
-    "~/Library/WebKit/com.akichase.mask",
+    "~/Library/WebKit/com.akichase.mask"
   ]
 end

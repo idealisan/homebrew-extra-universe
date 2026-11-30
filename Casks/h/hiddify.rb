@@ -20,6 +20,6 @@ cask "hiddify" do
   zap trash: [
     "~/Library/Application Support/app.hiddify.com",
     "~/Library/Preferences/app.hiddify.com.plist",
-    "~/Library/Saved Application State/app.hiddify.com.savedState",
+    "~/Library/Saved Application State/app.hiddify.com.savedState"
   ]
 end

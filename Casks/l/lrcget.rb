@@ -26,6 +26,6 @@ cask "lrcget" do
     "~/Library/Application Support/net.lrclib.lrcget",
     "~/Library/Caches/net.lrclib.lrcget",
     "~/Library/Preferences/net.lrclib.lrcget.plist",
-    "~/Library/WebKit/net.lrclib.lrcget",
+    "~/Library/WebKit/net.lrclib.lrcget"
   ]
 end

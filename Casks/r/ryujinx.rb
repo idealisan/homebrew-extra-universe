@@ -28,6 +28,6 @@ cask "ryujinx" do
     "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/org.ryujinx.Ryujinx",
     "~/Library/Application Support/Ryujinx",
     "~/Library/Logs/Ryujinx",
-    "~/Library/Preferences/org.ryujinx.Ryujinx.plist",
+    "~/Library/Preferences/org.ryujinx.Ryujinx.plist"
   ]
 end

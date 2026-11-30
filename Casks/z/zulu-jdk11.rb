@@ -22,7 +22,7 @@ cask "zulu-jdk11" do
   artifact "zulu-11.jdk", target: "/Library/Java/JavaVirtualMachines/zulu-11.jdk"
 
   zap trash: [
-    "~/Library/Preferences/com.azul.zulu.11.plist",
+    "~/Library/Preferences/com.azul.zulu.11.plist"
   ]
 
   caveats <<~EOS

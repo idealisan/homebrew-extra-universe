@@ -21,12 +21,11 @@ cask "linkandroid" do
   app "LinkAndroid.app"
 
   zap trash: [
-
-    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/LinkAndroid"
-    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/LinkAndroid.helper.GPU"
-    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/T/.LinkAndroid.PxXBHu"
-    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/T/.LinkAndroid.gQuO6t"
-    "~/Library/Application Support/linkandroid"
+    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/LinkAndroid",
+    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/C/LinkAndroid.helper.GPU",
+    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/T/.LinkAndroid.PxXBHu",
+    "/var/folders/py/n14256yd5r5ddms88x9bvsv40000gn/T/.LinkAndroid.gQuO6t",
+    "~/Library/Application Support/linkandroid",
     "~/Library/Preferences/LinkAndroid.plist"
   ]
 end
