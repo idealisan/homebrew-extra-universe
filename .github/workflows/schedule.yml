@@ -46,7 +46,7 @@ jobs:
 
   bump-casks:
     name: Bump casks
-    if: github.repository == 'brewforge/homebrew-extras'
+    if: github.repository == 'idealisan/homebrew-extra-universe'
     runs-on: ${{ matrix.os }}
 
     strategy:
@@ -78,6 +78,6 @@ jobs:
           HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.HOMEBREW_GITHUB_API_TOKEN }}
         shell: bash -ieo pipefail {0}
         run: |
-          rsync -lrv --exclude=.git "$(pwd)" "$(brew --repository brewforge/extras)"
-          cd "$(brew --repository brewforge/extras)"
+          rsync -lrv --exclude=.git "$(pwd)" "$(brew --repository idealisan/extra-universe)"
+          cd "$(brew --repository idealisan/extra-universe)"
           ./.github/actions/bump-casks/script.sh

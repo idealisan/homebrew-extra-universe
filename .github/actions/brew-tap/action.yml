@@ -8,7 +8,7 @@ runs:
     - name: Add Tap
       shell: bash -ieo pipefail {0}
       run: |
-        brew tap brewforge/extras
+        brew tap idealisan/extra-universe
 
     - name: Install Homebrew's dependencies
       shell: bash -ieo pipefail {0}

@@ -1,10 +1,10 @@
 # Homebrew-Extras
 
-![Homebrew](https://img.shields.io/badge/-Homebrew-FBB040?labelColor=555555&logoColor=FFFFFF&logo=homebrew) ![CI](https://github.com/Brewforge/homebrew-extras/actions/workflows/schedule.yml/badge.svg) ![license](https://img.shields.io/github/license/Brewforge/homebrew-extras) ![code-size](https://img.shields.io/github/languages/code-size/Brewforge/homebrew-extras) ![repo-size](https://img.shields.io/github/repo-size/Brewforge/homebrew-extras)
+![Homebrew](https://img.shields.io/badge/-Homebrew-FBB040?labelColor=555555&logoColor=FFFFFF&logo=homebrew) ![CI](https://github.com/idealisan/homebrew-extra-universe/actions/workflows/schedule.yml/badge.svg) ![license](https://img.shields.io/github/license/idealisan/homebrew-extra-universe) ![code-size](https://img.shields.io/github/languages/code-size/idealisan/homebrew-extra-universe) ![repo-size](https://img.shields.io/github/repo-size/idealisan/homebrew-extra-universe)
 
 Extras [Homebrew](https://github.com/Homebrew/brew) 🍺 Casks Not Included in the Official [Homebrew-Cask](https://github.com/Homebrew/homebrew-cask) Tap
 
-👏 Welcome discussion on [Discussions](https://github.com/orgs/Brewforge/discussions). 🎙️
+👏 Welcome discussion on [Discussions](https://github.com/idealisan/homebrew-extra-universe/discussions). 🎙️
 
 ## 🍺 Get Started
 
@@ -21,7 +21,7 @@ For more details, check [Homebrew official site](https://brew.sh/).
 🚰 `Tap` this repo at the 1st time
 
 ```bash
-brew tap brewforge/extras
+brew tap idealisan/extra-universe
 ```
 
 🔍 Search
@@ -237,11 +237,11 @@ There are several manifests that the current contributors cannot fix, welcome yo
 
 ## 🌟 STAR ME
 
-[![Star History](https://starchart.cc/Brewforge/homebrew-extras.svg?variant=adaptive)](https://starchart.cc/Brewforge/homebrew-extras)
+[![Star History](https://starchart.cc/idealisan/homebrew-extra-universe.svg?variant=adaptive)](https://starchart.cc/idealisan/homebrew-extra-universe)
 
 ## ✨ Contributing
 
-Please directly initiate a [pull request](https://github.com/Brewforge/homebrew-extras/compare) or [issue](https://github.com/Brewforge/homebrew-extras/issues/new/choose).
+Please directly initiate a [pull request](https://github.com/idealisan/homebrew-extra-universe/compare) or [issue](https://github.com/idealisan/homebrew-extra-universe/issues/new/choose).
 
 <!-- ## ❤️ Sponsors -->
 

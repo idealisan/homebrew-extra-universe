@@ -13,8 +13,8 @@ runs:
     - uses: oleksiyrudenko/gha-git-credentials@v2-latest
       with:
         global: true
-        name: "Brewforge-Bot"
-        email: "brewforge-bot@aliyun.com"
+        name: "idealisan"
+        email: "idealisan@gmail.com"
         token: "${{ inputs.HOMEBREW_GITHUB_API_TOKEN }}"
 
     - name: show git context
