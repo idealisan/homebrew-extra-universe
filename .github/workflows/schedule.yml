@@ -3,8 +3,8 @@ name: schedule
 on:
   # pull_request:
   #   branches: [main]
-  # push:
-  #   branches: [fix-*]
+  push:
+    branches: [main]
   schedule:
     # Every 12 hours
     # - cron: "20 */12 * * *"
