@@ -6,7 +6,7 @@ class OpencodeLark < Formula
   # in `init`. Pinned to commit 3e75c15 (just after v0.5.1).
   url "https://github.com/idealisan/opencode-lark/archive/3e75c15c861a9fdf6f33e5e21b5eed63ae51cc4c.tar.gz"
   sha256 "dff635c8b260f405f858683aeaf64a74efc1f2c2fc1a46169679bb7884c2592d"
-  version "0.5.1-3e75c15"
+  version "0.6.14"
 
   depends_on "bun"
 
