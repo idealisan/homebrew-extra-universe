@@ -1,24 +1,24 @@
 class SunRayNogui < Formula
   desc "Headless Xray-core proxy client (Linux servers, no user interface)"
   homepage "https://github.com/idealisan/sun-ray/"
-  version "0.20.22"
+  version "0.20.24"
 
   on_macos do
     # Upstream only builds the headless variant for Linux. This URL keeps the
     # formula loadable on all systems; the installed helper explains that.
     url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-darwin-arm64.zip"
-    sha256 "042660260689505c5951bf210c7287d7bac9b0bbcd1f04f4b09f3c2002d8c12e"
+    sha256 "3318d38bda8505a4b7f52c36fe9e86cb944143cce9839df2c96af388f8533252"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-nogui-linux-arm64"
-      sha256 "48f99ec165173ac79c92415e820e576115739b69a3e40cb02fa2fa33fdb4d067"
+      sha256 "37586fbb0badc04a8e943a70367c6765d2ce05a32b16a6333c6aad90a79c1919"
     end
 
     on_intel do
       url "https://github.com/idealisan/sun-ray/releases/download/v#{version}/sun-ray-nogui-linux-amd64"
-      sha256 "b390f088a3fe809671556d441a356e22830adc21f1be422c4bf1ec1225448309"
+      sha256 "fe40aa07c1e6ce94d81cd07cf26d0072c34f7beed07e176d351c71ad21d87dcb"
     end
   end
 

@@ -1,5 +1,5 @@
 cask "openai-translator" do
-  version "0.6.62"
+  version "0.6.81"
   sha256 "6df834fe74f099d16947706722123c7b89e30157745037341d9caf1ee935a153"
 
   url "https://github.com/openai-translator/openai-translator/releases/download/v#{version}/OpenAI.Translator_#{version}_aarch64.dmg"
